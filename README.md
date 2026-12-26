@@ -56,3 +56,7 @@ Fully playable with mouse or touch.
 ## Design notes
 
 See `DESIGN.md` for where this goes next.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
